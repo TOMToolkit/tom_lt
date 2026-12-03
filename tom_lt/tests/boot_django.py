@@ -18,6 +18,7 @@ def boot_django():
     settings.configure(
         BASE_DIR=BASE_DIR,
         DEBUG=True,
+        TARGET_TYPE='SIDEREAL',
         ROOT_URLCONF=__name__,
         DATABASES={
             'default': {

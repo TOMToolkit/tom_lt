@@ -43,7 +43,7 @@ classifiers = [
 dynamic = ["version"]
 requires-python = ">=3.11,<3.15"
 dependencies = [
-    "tomtoolkit @ git+https://github.com/TOMToolkit/tom_base.git@1652-python-310-eol-in-october-2026",
+    "tomtoolkit>=3.3.0a",
     "suds-py3~=1.4",
     "lxml>=6.1.3"
 ]
